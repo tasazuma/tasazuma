@@ -52,8 +52,8 @@ flowchart LR
 
 ## 🛠 主な個人プロジェクト
 
-### `ex-day` ― いつもの一日に、ちょっとした発見を
-[Website](https://ex-day.com) / [GitHub](https://github.com/ex-day)
+### `ex-day` ― いつもの一日に、ちょっとした発見を（公開準備中）
+[GitHub](https://github.com/ex-day)
 
 ユーザー投稿の体験知をもとに、スキマ時間の過ごし方や「ちょっと寄り道してみよう」と思える体験を対話形式で提案するローカル体験レコメンドサービスです。
 - PostgreSQL / PostGIS / pgvector を活用したデータ・検索設計
@@ -115,7 +115,6 @@ Human-AI Collaboration Engineering / Harness Engineering / Context Engineering /
 お仕事のご相談、プロジェクトへの参加、AIとの協業に関する情報交換など、お気軽にご連絡ください。
 
 - ✉️ Email: `asazuma.work [at] gmail.com`
-- 🌐 Website: https://crelua.com
 - 📝 Zenn: https://zenn.dev/tasazuma
 - 📓 note: https://note.com/brave_echium7688
 - 💬 ex-day: [Discussions](https://github.com/orgs/ex-day/discussions)
